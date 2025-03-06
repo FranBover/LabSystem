@@ -1,0 +1,401 @@
+/* Estilos generales */
+#conteiner {
+    display: flex;
+    flex-direction:column;
+    width: 100%;
+    height:100%;
+    overflow:auto;
+    max-width: 1500px;
+    max-height:900px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.encabezado {
+    font-family: sans-serif;
+    color: white;
+    width: 35%;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+    .encabezado h1 {
+        /* Estilo para el título principal de la gestión de empleados */
+        font-family: 'Arial', sans-serif; /* Fuente profesional y limpia */
+        font-size: 28px; /* Tamaño adecuado para un título */
+        font-weight: bold; /* Negrita para destacar */
+        color: #2c3e50; /* Azul oscuro profesional */
+        text-align: center; /* Centrado en la página */
+        margin: 20px 0; /* Espaciado arriba y abajo */
+        padding: 10px; /* Espaciado interno */ /* Espaciado entre letras */
+        text-transform: uppercase; /* Texto en mayúsculas */
+        border-radius: 5px; /* Bordes redondeados */
+        box-shadow: 0px 5px 7px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+    }
+
+    .encabezado label {
+        display: inline-block;
+        margin: 5px 10px;
+        font-weight: bold;
+        font-size: 10px;
+        font-family: sans-serif;
+    }
+.datosCli {
+    font-weight:bold;
+    font-size:20px;
+}
+.datosCliente, #direccion,
+#ProductosServicio,
+.grid-container,.grid-container-pedidos,
+#panel2, fechaServicio, empleado, facturas, consumoInterno, descPedido 
+{
+    margin-top: 20px;
+    padding: 15px;
+    font-size: 20px;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+.grid
+{
+    flex: 2;
+    background:#f1f1f1;
+    border-radius: 25px;
+    background-color: #f1f1f1;
+    overflow: auto;
+    margin: 10px;
+    min-height: 200px;
+    max-height: 800px;
+    font-size:15px;
+}
+.grid-nuevo-servicio
+{
+    flex: 2;
+    background:#f1f1f1;
+    border-radius: 25px;
+    background-color: #f1f1f1;
+    overflow: auto;
+    margin: 10px;
+    min-height: 300px;
+    max-height: 900px;
+}
+/* Contenedor principal */
+.datosCliente {
+    width: 90%;
+    /* Ajusta según tu necesidad */
+    padding: 15px;
+    margin:10px auto;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Espaciado entre elementos */
+    font-family: Arial, sans-serif;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+    /* Título */
+    .datosCliente label:first-child {
+        font-size: 18px;
+        font-weight: bold;
+        color: #007bff;
+        margin-bottom: 10px;
+    }
+
+    /* Cada fila (div que agrupa un label con su dato) */
+    .datosCliente div {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+/* Etiquetas de texto */
+.datosCli {
+    font-size: 18px;
+    color: #333;
+}
+
+/* Resaltar etiquetas clave */
+.datosCliente div label:first-child {
+    font-weight: bold;
+    color: #0056b3;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .datosCliente {
+        max-width: 100%;
+        padding: 10px;
+    }
+
+    .datosCli {
+        font-size: 12px;
+    }
+}
+
+.grid-container-pedidos
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    height:100%;
+}
+.grillaPr {
+    width: 100%;
+}
+
+#descPedido button {
+    margin: 2px;
+    padding: 5px;
+}
+
+    .datosCliente label,
+    #ProductosServicio label {
+        display: block;
+        font-weight: bold;
+        margin-top: 10px;
+        color: #495057;
+    }
+
+    .datosCliente input[type="text"],
+    .datosCliente input[type="number"],
+    .datosCliente textarea,
+    #ProductosServicio input[type="text"],
+    #ProductosServicio input[type="number"] {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid #ced4da;
+        border-radius: 5px;
+        box-sizing: border-box;
+    }
+
+textarea {
+    resize: vertical;
+}
+
+button,
+input[type="button"],
+input[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+    button:hover,
+    input[type="button"]:hover,
+    input[type="submit"]:hover {
+        background-color: #0056b3;
+    }
+.grid-container {
+    width: 90%;
+    margin: 10px auto;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+.grid-container h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.lista {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+    .lista th,
+    .lista td {
+        padding: 10px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .lista th {
+        background-color: #3d5e7f;
+        color: #fff;
+    }
+
+    .lista tr:hover {
+        background-color: #f1f1f1;
+    }
+
+#panel2 {
+    text-align: center;
+    margin-top: 20px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    width: 90%;
+    margin:10px auto;
+}
+
+.calendar-container {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+    .calendar-container .aspNetCalendar {
+        border-radius: 5px;
+        border: 1px solid #ddd;
+    }
+
+#btnAgregarP {
+    width: 100%;
+    background-color: #28a745;
+    margin-top: 15px;
+    color: #fff;
+}
+
+    #btnAgregarP:hover {
+        background-color: #218838;
+    }
+/* Contenedor principal de la grilla */
+.grid-container-pedidos {
+    width: 90%;
+    margin:10px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Contenedor interno con scroll si es necesario */
+.grid-container-pedidos > div {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 10px;
+}
+/* Estilos generales para la tabla */
+.lista {
+    width: 100%; /* Se ajusta al ancho del div */
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    margin:2px auto;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+    /* Cabecera */
+    .lista th {
+        background-color: #007bff;
+        color: white;
+        padding: 12px;
+        text-align: center;
+        font-weight: bold;
+        border-bottom: 2px solid #0056b3;
+    }
+
+    /* Celdas */
+    .lista td {
+        padding: 10px;
+        color: #333;
+        text-align: center;
+    }
+
+    /* Filas alternas */
+    .lista tr:nth-child(even) {
+        background-color: #f8f9fa;
+    }
+
+    /* Hover */
+    .lista tr:hover {
+        background-color: #cce5ff;
+        transition: 0.3s ease-in-out;
+    }
+
+    /* Ajuste para paginación */
+    .lista .pagination {
+        margin-top: 10px;
+        text-align: center;
+    }
+#descPedido h4 {
+text-align:center;
+font-size:23px;
+font-weight:bold;
+font-family:'Times New Roman';
+
+}
+#GrillaProductoPedido {
+width:90%;
+margin:5px auto;
+}
+/* Hacer la tabla responsiva */
+@media (max-width: 768px) {
+    .lista {
+        font-size: 12px;
+    }
+
+        .lista th, .lista td {
+            padding: 8px;
+        }
+}
+.section {
+    text-align: center;
+    font-size: 22px;
+    
+}
+.radio-group {
+    display: flex;
+    gap: 1rem; /* Espacio entre los botones */
+    margin: 10px 0;
+}
+
+.rb {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left:5px;
+    color: black;
+    padding: 7px 13px;
+    outline: 2px solid #ccc;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+    .rb input[type="radio"] {
+        margin: 5px;
+        background-color: #2c3e50;
+        color: #2c3e50;
+    }
+
+    .rb:hover {
+        color: white;
+        background-color: #2c3e50;
+        border-color: #888;
+    }
+
+    .rb:hover {
+        color: white;
+        background-color: #2c3e50;
+        border-color: #888;
+    }
+.Inp{
+    border: 2px solid black;
+    width:500px;
+    margin:10px;
+    border-radius:5px;
+    
+}
+.btnAgregar1{
+margin:5px auto;
+width:100px;
+height:200px;
+}

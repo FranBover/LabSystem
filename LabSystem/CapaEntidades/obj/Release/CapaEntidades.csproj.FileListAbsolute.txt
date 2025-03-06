@@ -1,0 +1,6 @@
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\bin\Release\CapaEntidades.dll
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\bin\Release\CapaEntidades.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\obj\Release\CapaEntidades.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\obj\Release\CapaEntidades.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\obj\Release\CapaEntidades.dll
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\obj\Release\CapaEntidades.pdb

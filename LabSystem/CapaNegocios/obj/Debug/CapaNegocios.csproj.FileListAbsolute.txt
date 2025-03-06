@@ -1,0 +1,330 @@
+C:\Users\user\Desktop\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Desktop\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 20 10\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 01-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\franc\OneDrive\Escritorio\final pp3\pp3 11-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\respaldo\pp3 14-11\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 01-12\pp3 01-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 14-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 17-12\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 17-12 - copia\pp3 16-12\pp3 16-12\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3-14-02-2025\pp3 20-01-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3-14-02-2025\pp3 14-02-2025 codigo actualizado\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 25-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\obj\Debug\CapaNego.1D246B3C.Up2Date
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\bin\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\bin\Debug\CapaNegocios.pdb
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\obj\Debug\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\obj\Debug\CapaNegocios.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaNegocios\obj\Debug\CapaNegocios.pdb

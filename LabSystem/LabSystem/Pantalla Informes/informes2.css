@@ -1,0 +1,124 @@
+.container {
+    width: 100%;
+    
+}
+.contenido-central {
+    width: 80%;
+    margin-left: 200px;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Encabezado */
+#encabezado {
+    font-family: sans-serif;
+    color: white;
+    width: 35%;
+    height:200px;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+    #encabezado h1 {
+        /* Estilo para el título principal de la gestión de empleados */
+        font-family: 'Arial', sans-serif; /* Fuente profesional y limpia */
+        font-size: 28px; /* Tamaño adecuado para un título */
+        font-weight: bold; /* Negrita para destacar */
+        color: #2c3e50; /* Azul oscuro profesional */
+        text-align: center; /* Centrado en la página */
+        margin: 20px 0; /* Espaciado arriba y abajo */
+        padding: 10px; /* Espaciado interno */ /* Espaciado entre letras */
+        text-transform: uppercase; /* Texto en mayúsculas */
+        border-radius: 5px; /* Bordes redondeados */
+        box-shadow: 0px 5px 7px rgba(0, 0, 0, 0.1); /* Sombra ligera */
+    }
+/* Estilo para el contenedor del gráfico */
+.chart-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:90%;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+asp\:Chart {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 8px;
+}
+
+/* Personalización del gráfico */
+.chart-container .asp-Chart {
+    border: none;
+    height:100%;
+    width:100%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.chart-container .asp-Chart .ChartArea {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+/* Contenedor del gráfico */
+#barchart_values {
+    width: 100%;
+    max-width: 900px;
+    height: 400px;
+    margin: 20px auto;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 12px;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    /* Efecto hover para resaltar el gráfico */
+    #barchart_values:hover {
+        transform: scale(1.02);
+        box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+/* Animación de carga */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#barchart_values {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Diseño responsivo */
+@media (max-width: 768px) {
+    #barchart_values {
+        width: 95%;
+        height: 300px;
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    #barchart_values {
+        height: 250px;
+    }
+}

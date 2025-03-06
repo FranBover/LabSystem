@@ -1,0 +1,11 @@
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Release\CapaNegocios.dll
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Release\CapaNegocios.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Release\CapaDatos.dll
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Release\CapaEntidades.dll
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Release\CapaDatos.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\bin\Release\CapaEntidades.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Release\CapaNegocios.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Release\CapaNegocios.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Release\CapaNegocios.csproj.CopyComplete
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Release\CapaNegocios.dll
+D:\labsys2024\pp3 26-9\pp3\CapaNegocios\obj\Release\CapaNegocios.pdb

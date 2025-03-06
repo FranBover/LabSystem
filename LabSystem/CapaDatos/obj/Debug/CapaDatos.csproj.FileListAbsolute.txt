@@ -1,0 +1,504 @@
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Desktop\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3Fecha1409\pp3 FRAN\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3 26-9\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Downloads\pp3 19 10\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3 20 10\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3 01-11\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 11-11\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 14-11\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 14-12\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 16-12\pp3 16-12\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 20-01-2025\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3-14-02-2025\pp3 18-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 22-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Memory.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Memory.xml
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.Up2Date
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+C:\Users\user\Desktop\pp3 26-02-2025\pp3\CapaDatos\obj\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\CapaDatos.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\CapaDatos.pdb
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.batteries_v2.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.core.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\SQLitePCLRaw.provider.dynamic_cdecl.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Buffers.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Memory.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\Microsoft.Data.Sqlite.xml
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Buffers.xml
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Configuration.ConfigurationManager.xml
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Memory.xml
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Numerics.Vectors.xml
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\obj\Debug\CapaDatos.csproj.CopyComplete
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\obj\Debug\CapaDatos.dll
+D:\labsys2024\pp3 26-02-2025V2\pp3\CapaDatos\obj\Debug\CapaDatos.pdb

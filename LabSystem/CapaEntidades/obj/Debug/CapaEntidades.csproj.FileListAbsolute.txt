@@ -1,0 +1,48 @@
+C:\Users\user\Desktop\pp3\CapaEntidades\bin\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3\CapaEntidades\bin\Debug\CapaEntidades.pdb
+C:\Users\user\Desktop\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\pp3\CapaEntidades\obj\Debug\CapaEntidades.dll
+C:\Users\user\Desktop\pp3\CapaEntidades\obj\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3\CapaEntidades\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3\CapaEntidades\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+D:\labsys2024\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3\CapaEntidades\obj\Debug\CapaEntidades.dll
+D:\labsys2024\pp3\CapaEntidades\obj\Debug\CapaEntidades.pdb
+C:\pp3\CapaEntidades\bin\Debug\CapaEntidades.dll
+C:\pp3\CapaEntidades\bin\Debug\CapaEntidades.pdb
+C:\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+C:\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+C:\pp3\CapaEntidades\obj\Debug\CapaEntidades.dll
+C:\pp3\CapaEntidades\obj\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3Fecha1409\pp3\CapaEntidades\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaEntidades\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3Fecha1409\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+D:\labsys2024\pp3Fecha1409\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3Fecha1409\pp3\CapaEntidades\obj\Debug\CapaEntidades.dll
+D:\labsys2024\pp3Fecha1409\pp3\CapaEntidades\obj\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\obj\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 26-9\pp3\CapaEntidades\obj\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 01-11\pp3\CapaEntidades\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 01-11\pp3\CapaEntidades\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 01-11\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 01-11\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 01-11\pp3\CapaEntidades\obj\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 01-11\pp3\CapaEntidades\obj\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaEntidades\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaEntidades\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaEntidades\obj\Debug\CapaEntidades.dll
+D:\labsys2024\pp3 01-12\pp3 02-12\pp3\CapaEntidades\obj\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaEntidades\bin\Debug\CapaEntidades.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaEntidades\bin\Debug\CapaEntidades.pdb
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.AssemblyReference.cache
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaEntidades\obj\Debug\CapaEntidades.csproj.CoreCompileInputs.cache
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaEntidades\obj\Debug\CapaEntidades.dll
+D:\labsys2024\pp3-27-12\pp3 17-12-v2\pp3\CapaEntidades\obj\Debug\CapaEntidades.pdb
